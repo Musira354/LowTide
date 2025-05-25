@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+    @apply text-lowtide-black;
+  }
+  
+  body {
+    @apply bg-lowtide-offwhite;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-medium;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-2 transition duration-300 ease-in-out text-sm uppercase tracking-wider;
+  }
+  
+  .btn-primary {
+    @apply btn bg-lowtide-black text-white hover:bg-lowtide-darkbrown;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-transparent border border-lowtide-black text-lowtide-black hover:bg-lowtide-black hover:text-white;
+  }
+  
+  .container-custom {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+
+  .nav-link {
+    @apply text-lowtide-black hover:text-lowtide-brown transition-colors duration-300 uppercase text-sm tracking-wider;
+  }
+}
