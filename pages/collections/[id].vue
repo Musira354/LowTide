@@ -47,6 +47,6 @@ const products = productStore.getProductsByCollection(collectionId);
 
 // Update page title
 useHead({
-  title: collection ? `${collection.name} - Low Tide Leather` : 'Collection - Low Tide Leather'
+  title: collection ? `${collection.name} - Rove Atelier` : 'Collection - Rove Atelier'
 });
 </script>

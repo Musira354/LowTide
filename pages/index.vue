@@ -69,7 +69,7 @@
           <div>
             <h2 class="text-2xl font-medium uppercase tracking-wider mb-6">Our Story</h2>
             <p class="mb-4 text-gray-700">
-              Low Tide Leather was founded with a simple mission: to create timeless, functional leather goods that improve with age and tell a story.
+              Rove Atelier was founded with a simple mission: to create timeless, functional leather goods that improve with age and tell a story.
             </p>
             <p class="mb-6 text-gray-700">
               Each piece is carefully handcrafted in our workshop using traditional techniques and the finest materials. We believe in slow fashion and creating products that will last for generations.

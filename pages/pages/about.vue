@@ -4,7 +4,7 @@
     <div class="relative h-96">
       <img 
         src="https://images.pexels.com/photos/4049829/pexels-photo-4049829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" 
-        alt="About Low Tide Leather"
+        alt="About Rove Atelier"
         class="w-full h-full object-cover"
       />
       <div class="absolute inset-0 bg-black bg-opacity-40"></div>
@@ -20,12 +20,12 @@
       <div class="container-custom">
         <div class="max-w-3xl mx-auto">
           <h2 class="text-2xl font-medium uppercase tracking-wider mb-8 text-center">
-            About Low Tide Leather
+            About Rove Atelier
           </h2>
           
           <div class="prose prose-lg mx-auto">
             <p>
-              Low Tide Leather was founded in 2015 with a simple mission: to create timeless, functional leather goods that improve with age and tell a story. What began as a hobby in a small apartment has grown into a workshop dedicated to craftsmanship and quality.
+              Rove Atelier was founded in 2015 with a simple mission: to create timeless, functional leather goods that improve with age and tell a story. What began as a hobby in a small apartment has grown into a workshop dedicated to craftsmanship and quality.
             </p>
             
             <p>
@@ -146,6 +146,6 @@
 <script setup>
 // Update page title
 useHead({
-  title: 'Our Story - Low Tide Leather'
+  title: 'Our Story - Rove Atelier'
 });
 </script>

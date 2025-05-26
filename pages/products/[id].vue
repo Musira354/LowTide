@@ -188,6 +188,6 @@ function addToCart() {
 
 // Update page title
 useHead({
-  title: product ? `${product.name} - Low Tide Leather` : 'Product - Low Tide Leather'
+  title: product ? `${product.name} - Rove Atelier` : 'Product - Rove Atelier'
 });
 </script>

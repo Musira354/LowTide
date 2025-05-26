@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import svgLoader from 'vite-svg-loader'
+
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   devtools: { enabled: false },
@@ -9,7 +11,7 @@ export default defineNuxtConfig({
   ],
   app: {
     head: {
-      title: 'Low Tide Leather - Handcrafted Leather Goods',
+      title: 'Rove Atelier - Handcrafted Leather Goods',
       meta: [
         { name: 'description', content: 'Handcrafted leather goods made with care and attention to detail.' }
       ],
@@ -24,5 +26,8 @@ export default defineNuxtConfig({
     public: {
       apiBase: '/api'
     }
+  },
+  vite: {
+    plugins: [svgLoader()]
   }
 })

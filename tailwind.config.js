@@ -17,6 +17,7 @@ export default {
           light: '#F5F5DC',
           offwhite: '#FAF9F6',
           black: '#1A1A1A',
+          latte: '#f6e7d2',
         }
       },
       fontFamily: {

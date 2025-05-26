@@ -142,7 +142,7 @@ import { ref } from 'vue';
 
 // Update page title
 useHead({
-  title: 'Contact Us - Low Tide Leather'
+  title: 'Contact Us - Rove Atelier'
 });
 
 const form = ref({

@@ -1,10 +1,10 @@
 <template>
-  <footer class="bg-lowtide-tan text-lowtide-black pt-16 pb-12">
+  <footer class="bg-lowtide-latte text-lowtide-black pt-16 pb-12">
     <div class="container-custom">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Company info -->
         <div class="space-y-4">
-          <h3 class="text-xl font-medium uppercase tracking-wider">Low Tide Leather</h3>
+          <h3 class="text-xl font-medium uppercase tracking-wider">Rove Atelier</h3>
           <p class="text-sm">
             Handcrafted leather goods made with care and attention to detail.
           </p>
@@ -51,34 +51,13 @@
           </ul>
         </div>
 
-        <!-- Newsletter -->
-        <div>
-          <h3 class="text-sm font-semibold uppercase tracking-wider mb-4">Newsletter</h3>
-          <p class="text-sm mb-4">
-            Subscribe to receive updates, access to exclusive deals, and more.
-          </p>
-          <form @submit.prevent="subscribeToNewsletter" class="flex flex-col space-y-4">
-            <input 
-              type="email" 
-              v-model="email"
-              placeholder="Enter your email"
-              class="px-4 py-2 bg-white text-lowtide-black focus:outline-none"
-              required
-            />
-            <button 
-              type="submit"
-              class="bg-lowtide-black text-white px-4 py-2 text-sm uppercase tracking-wider hover:bg-lowtide-darkbrown transition duration-300"
-            >
-              Subscribe
-            </button>
-          </form>
-        </div>
+        
       </div>
 
       <div class="border-t border-lowtide-brown/20 mt-12 pt-8">
         <div class="flex flex-col md:flex-row justify-between items-center">
           <p class="text-sm">
-            &copy; {{ new Date().getFullYear() }} Low Tide Leather. All rights reserved.
+            &copy; {{ new Date().getFullYear() }} Rove Atelier. All rights reserved.
           </p>
           <div class="flex space-x-4 mt-4 md:mt-0">
             <NuxtLink to="/pages/privacy-policy" class="text-sm hover:text-lowtide-brown">
@@ -114,12 +93,5 @@ const infoLinks = [
   { name: 'FAQ', href: '/pages/faq' },
 ];
 
-function subscribeToNewsletter() {
-  // In a real app, we would send this to a backend
-  console.log('Subscribed with email:', email.value);
-  // Reset form
-  email.value = '';
-  // Show success message
-  alert('Thank you for subscribing to our newsletter!');
-}
+
 </script>
