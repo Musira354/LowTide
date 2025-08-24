@@ -33,11 +33,12 @@
         </button>
 
         <!-- Logo -->
-        <div
+        <NuxtLink
           class="flex-1 flex items-center space-x-4 justify-center lg:justify-start lg:flex-none"
+          to="/"
         >
-          <ralogohori to="/" class="w-auto h-10" />
-        </div>
+          <ralogohori  class="w-auto h-10" />
+        </NuxtLink>
 
         <!-- Desktop navigation -->
         <nav class="hidden lg:flex space-x-8">

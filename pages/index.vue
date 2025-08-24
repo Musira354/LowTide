@@ -88,9 +88,14 @@
         <h2 class="text-2xl font-medium uppercase tracking-wider text-center mb-4">
           Follow Our Journey
         </h2>
-        <p class="text-center mb-12 text-gray-700">
-          @lowtideleather
-        </p>
+        <a
+  href="https://www.instagram.com/roveatelierofficial/"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="block text-center mb-12 text-gray-700 hover:underline"
+>
+  @roveatelierofficial
+</a>
         
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
           <div v-for="(image, index) in instagramImages" :key="index" class="aspect-square overflow-hidden">
